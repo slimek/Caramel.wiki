@@ -1,1 +1,1 @@
-Caramel (C) 2015
+Caramel C++ Library
