@@ -16,8 +16,8 @@ Caramel 的命名慣例主要模仿微軟的 .NET Framework。
 * [[Concurrent|package Concurrent zh]]
  * 提供各種多緒安全的容器，大多是 STL 或 Boost 容器的淺層包裝。
 * [[Data|package Data zh]]
- 1 將資料直接存放在程式碼中的構件。
- 2 用於處理二進位資料的元件。
+ * 將資料直接存放在程式碼中的構件。
+ * 用於處理二進位資料的元件。
 * [[DateTime|package DateTime zh]]
  * 基於 Boost.DateTime 的時間日期元件。
 * [[Error|package Error zh]]
