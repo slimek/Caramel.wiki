@@ -7,10 +7,10 @@ Caramel 的命名慣例主要模仿微軟的 .NET Framework。
 ### 常用套件
 這些是用途比較廣泛的套件，目前已經使用在多個應用程式之中，功能較完善，測試也比較齊全。
 
-* [[Android|package Android zh]]
-* [[Async|package Async zh]]
-* [[Chrono|package Chrono zh]]
-* [[Concurrent|package Concurrent zh]]
+* [[Android|package Android zh]]：提供在 Android 平台特有的功能，包括 JNI 呼叫等。
+* [[Async|package Async zh]]：以 [[AnyEvent|class AnyEvent zh]] 為中心，提供非同步的訊息互動構件。
+* [[Chrono|package Chrono zh]]：基於 Boost.Chrono 的計時元件。預計在 VS2015 正式發行後改用 std::chrono。
+* [[Concurrent|package Concurrent zh]]：提供各種多緒安全的容器，大多是 STL 或 Boost 容器的淺層包裝。
 * [[Data|package Data zh]]
 * [[DateTime|package DateTime zh]]
 * [[Error|package Error zh]]
