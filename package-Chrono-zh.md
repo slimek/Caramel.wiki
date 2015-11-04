@@ -78,3 +78,5 @@ while ( !timeout )
 * `Stopwatch< ClockT >`
 * `TimedBool< ClockT >`
 
+## 已知問題
+`Seconds` 和 `Ticks` 的建構函式照道理應該都可以標明為 `constexpr`，但在 Visual C++ 2015 編譯時，想用這兩個類別宣告 `constexpr` 會導致 C2127 錯誤「illegal initialization of 'constexpr' entity with a non-constant expression」。目前還不知道原因為何。 
