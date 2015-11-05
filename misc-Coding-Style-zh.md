@@ -11,9 +11,10 @@ Caramel 的命名慣例主要參考下列對象：
 
 ### 模板參數
 
-模板參數名稱是型別名稱。
+模板參數如果是型別，套用型別名稱；如果是數值，套用變數名稱。
 
-如果在模板類別中要提供模板參數的型別定義，則後綴 `Type`。例如：
+
+如果在模板類別中要提供模板參數的型別定義，則後綴 `Type`。
 
 ```C++
 template< typename Clock >
@@ -27,5 +28,37 @@ public:
 	typedef typename Clock::TimePoint TimePoint;
 	
 	// ...
+};
+```
+
+如果模板類別是單一型別的容器類別，那麼參數名稱可以直接使用 `T`，通常會有一個 `ValueType` 型別定義。
+
+```C++
+template< typename T, Usize size >
+class Array
+{
+public:
+
+    typedef T ValueType;
+
+    // ...
+};
+```
+
+在模板成員函式中，如果參數名稱和模板本身的參數名稱或型別定義衝突，可以後綴 `2`。
+
+```C++
+template< typename Rep, typename Period >
+class Duration
+{
+public:
+
+    Duration( const Duration& duration );
+
+    // 各種不同實值型別和週期的 duration 可以彼此轉換。
+    template< typename Rep2, typename Period2 >
+    Duration( const Duration< Rep2, Period2 >& duration );
+
+    // ...
 };
 ```
